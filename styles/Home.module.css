@@ -1,0 +1,415 @@
+/* ── Bajaj Brand Colors ──────────────────────────────────────────────────────
+   Primary:      #0057B8  (Bajaj Blue)
+   Surface:      #FFFFFF  (White)
+   Accent:       #F5A623  (Gold — complements blue)
+   ──────────────────────────────────────────────────────────────────────────── */
+
+.page {
+  min-height: 100vh;
+  background: #f0f4fa;
+  color: #1a2a4a;
+  font-family: 'Inter', system-ui, sans-serif;
+  padding-bottom: 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+/* ── Header ─────────────────────────────────────────────────────────────────── */
+.header {
+  background: linear-gradient(135deg, #003d8f 0%, #0057b8 60%, #0070e0 100%);
+  border-bottom: 4px solid #F5A623;
+  padding: 36px 24px 30px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.header::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Ccircle cx='30' cy='30' r='20'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  pointer-events: none;
+}
+
+.badge {
+  display: inline-block;
+  background: rgba(245, 166, 35, 0.2);
+  color: #F5A623;
+  border: 1px solid rgba(245, 166, 35, 0.4);
+  padding: 4px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.title {
+  font-size: clamp(1.6rem, 4vw, 2.4rem);
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.subtitle {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+/* ── Content wrapper ─────────────────────────────────────────────────────────── */
+.content {
+  max-width: 760px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 32px 20px 0;
+}
+
+/* ── Cards ───────────────────────────────────────────────────────────────────── */
+.card {
+  background: #ffffff;
+  border: 1px solid #dce6f5;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 87, 184, 0.06);
+}
+
+.sectionTitle {
+  font-size: 11px;
+  font-weight: 800;
+  color: #0057b8;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sectionTitle::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: #dce6f5;
+}
+
+/* ── Input area ───────────────────────────────────────────────────────────────── */
+.label {
+  font-size: 12px;
+  color: #5577aa;
+  margin-bottom: 8px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.textarea {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 140px;
+  background: #f5f8ff;
+  border: 1.5px solid #b8cfe8;
+  border-radius: 10px;
+  color: #1a2a4a;
+  font-size: 14px;
+  font-family: 'Courier New', monospace;
+  padding: 14px;
+  resize: vertical;
+  outline: none;
+  line-height: 1.7;
+  transition: border-color 0.2s;
+  display: block;
+}
+
+.textarea:focus {
+  border-color: #0057b8;
+  box-shadow: 0 0 0 3px rgba(0, 87, 184, 0.1);
+}
+
+.btnRow {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+  align-items: center;
+}
+
+.btnPrimary {
+  background: linear-gradient(135deg, #0057b8, #0070e0);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 32px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 0.02em;
+  box-shadow: 0 4px 12px rgba(0, 87, 184, 0.3);
+  transition: opacity 0.2s, transform 0.1s;
+}
+
+.btnPrimary:hover { opacity: 0.9; transform: translateY(-1px); }
+.btnPrimary:active { transform: translateY(0); }
+.btnPrimary:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.btnGhost {
+  background: transparent;
+  color: #5577aa;
+  border: 1.5px solid #b8cfe8;
+  border-radius: 10px;
+  padding: 12px 20px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.btnGhost:hover { border-color: #0057b8; color: #0057b8; }
+
+.hint {
+  margin-left: auto;
+  color: #99aabb;
+  font-size: 12px;
+}
+
+/* ── Error box ───────────────────────────────────────────────────────────────── */
+.errorBox {
+  background: #fff5f5;
+  border: 1px solid #fca5a5;
+  border-radius: 10px;
+  padding: 14px 18px;
+  color: #dc2626;
+  font-size: 14px;
+  margin-top: 20px;
+}
+
+/* ── Results stack ───────────────────────────────────────────────────────────── */
+.results {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 28px;
+}
+
+/* ── Identity grid ───────────────────────────────────────────────────────────── */
+.identityGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.identityItem {
+  background: #f5f8ff;
+  border-radius: 10px;
+  padding: 12px 14px;
+  border-left: 3px solid #0057b8;
+}
+
+.identityKey {
+  color: #99aabb;
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 4px;
+}
+
+.identityVal {
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  color: #0057b8;
+  font-weight: 600;
+}
+
+/* ── Summary boxes ───────────────────────────────────────────────────────────── */
+.summaryRow {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.summaryBox {
+  flex: 1;
+  min-width: 100px;
+  background: #f5f8ff;
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+  border: 1px solid #dce6f5;
+}
+
+.summaryNum {
+  font-size: 28px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.summaryLabel {
+  font-size: 10px;
+  color: #99aabb;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-top: 6px;
+}
+
+/* ── Hierarchy cards ─────────────────────────────────────────────────────────── */
+.hierarchyGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.hierarchyCard {
+  background: #f5f8ff;
+  border-radius: 12px;
+  padding: 16px;
+  min-width: 200px;
+  border: 1.5px solid #dce6f5;
+}
+
+.hierarchyCard.cycle {
+  border-color: #fca5a5;
+  background: #fff8f8;
+}
+
+.hcHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.hcBadge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.hcBadge.tree {
+  background: rgba(0, 87, 184, 0.1);
+  color: #0057b8;
+}
+
+.hcBadge.cycleBadge {
+  background: rgba(220, 38, 38, 0.1);
+  color: #dc2626;
+}
+
+.hcIndex { color: #99aabb; font-size: 12px; }
+
+.hcDepth {
+  margin-left: auto;
+  color: #99aabb;
+  font-size: 12px;
+}
+
+.hcDepthVal { color: #F5A623; font-weight: 800; }
+
+.cycleMsg { color: #dc2626; font-size: 13px; }
+
+/* ── Tree nodes ──────────────────────────────────────────────────────────────── */
+.treeNodeWrap { /* outer wrapper, indent handled inline */ }
+
+.treeNodeLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  cursor: pointer;
+  user-select: none;
+  transition: background 0.15s;
+}
+
+.treeNodeLabel.root {
+  background: #0057b8;
+  color: #fff;
+}
+
+.treeNodeLabel.child {
+  background: rgba(0, 87, 184, 0.08);
+  color: #0057b8;
+}
+
+.treeNodeLabel.child:hover { background: rgba(0, 87, 184, 0.14); }
+
+.treeChevron { font-size: 10px; opacity: 0.6; }
+
+.treeChildren {
+  border-left: 2px solid rgba(0, 87, 184, 0.2);
+  margin-left: 14px;
+  padding-left: 8px;
+}
+
+/* ── Pill lists ──────────────────────────────────────────────────────────────── */
+.pillRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.pill {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-family: 'Courier New', monospace;
+  font-weight: 600;
+}
+
+.pill.invalid {
+  background: rgba(220, 38, 38, 0.08);
+  color: #dc2626;
+  border: 1px solid rgba(220, 38, 38, 0.2);
+}
+
+.pill.duplicate {
+  background: rgba(245, 166, 35, 0.1);
+  color: #b37800;
+  border: 1px solid rgba(245, 166, 35, 0.3);
+}
+
+.noneMsg {
+  color: #16a34a;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* ── Raw JSON ────────────────────────────────────────────────────────────────── */
+.rawJson {
+  cursor: pointer;
+}
+
+.rawJson summary {
+  color: #99aabb;
+  font-size: 13px;
+  font-weight: 600;
+  user-select: none;
+  padding: 4px 0;
+}
+
+.rawJson pre {
+  margin-top: 14px;
+  font-size: 12px;
+  color: #5577aa;
+  overflow-x: auto;
+  line-height: 1.7;
+  background: #f5f8ff;
+  border-radius: 8px;
+  padding: 14px;
+}
