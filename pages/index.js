@@ -7,7 +7,7 @@ P->Q, Q->R,
 G->H, G->H, G->I,
 hello, 1->2, A->`;
 
-// ── Tree node (recursive) ─────────────────────────────────────────────────────
+//  Tree node recursive component
 function TreeNode({ label, children, isRoot }) {
   const [open, setOpen] = useState(true);
   const hasChildren = children && Object.keys(children).length > 0;
@@ -33,7 +33,7 @@ function TreeNode({ label, children, isRoot }) {
   );
 }
 
-// ── Hierarchy card ────────────────────────────────────────────────────────────
+//  Hierarchy card 
 function HierarchyCard({ h, index }) {
   const isCycle = !!h.has_cycle;
   return (
@@ -58,7 +58,7 @@ function HierarchyCard({ h, index }) {
   );
 }
 
-// ── Pill list ─────────────────────────────────────────────────────────────────
+// Pill list 
 function PillList({ items, type }) {
   if (!items || items.length === 0)
     return <span className={s.noneMsg}>None ✓</span>;
@@ -71,7 +71,7 @@ function PillList({ items, type }) {
   );
 }
 
-// ── Main page ─────────────────────────────────────────────────────────────────
+//  Main page 
 export default function Home() {
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
